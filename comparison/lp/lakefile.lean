@@ -16,4 +16,4 @@ require LPBackendSoplexJSON from git
 package lpcompare
 
 @[default_target] lean_lib LpCompare where
-  roots := #[`LpCompare, `LpIndicator]
+  roots := #[`LpCompare, `LpIndicator, `LpFacility]

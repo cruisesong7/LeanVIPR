@@ -3,7 +3,7 @@
 This is the verification story: the boundary of the formal result, and what the
 parser's correctness theorems say. For how to run the checker see the
 [README](../README.md); for timings see
-[`benchmarks/README.md`](../benchmarks/README.md).
+[`benchmarks/CORPUS.md`](../benchmarks/CORPUS.md).
 
 ## What is trusted
 

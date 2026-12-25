@@ -64,7 +64,7 @@ saved certificates without a solver.
 | [`docs/TACTIC.md`](docs/TACTIC.md) | the `mip` tactics |
 | [`docs/VERIFICATION.md`](docs/VERIFICATION.md) | what is proved, and what is trusted |
 | [`docs/LAYOUT.md`](docs/LAYOUT.md) | how the development is organized |
-| [`benchmarks/README.md`](benchmarks/README.md) | the certificate corpus and measured results |
+| [`benchmarks/README.md`](benchmarks/README.md) | run the smoke tests, compare Lean tactics and time the Lean and C++ checkers |
 | [`docs/SCIP-SETUP.md`](docs/SCIP-SETUP.md) | building exact SCIP and writing certificates |
 | [`examples/audit/`](examples/audit/README.md) | adversarial and edge-case certificates, including ones other checkers mishandle, and the [upstream reports](docs/disclosure/README.md) |
 

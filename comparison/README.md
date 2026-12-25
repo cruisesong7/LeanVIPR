@@ -22,6 +22,7 @@ closes one of them breaks the build rather than going unnoticed.
 |---|---|
 | `LpCompare.lean` | `lp` closes what a Farkas argument reaches, over `Rat` and `Int`, and not the knapsack or `2x = 1` over `Int`, whose LP relaxations are feasible |
 | `LpIndicator.lean` | on the indicator example of `docs/TACTIC.md`, `maximize` certifies 30, or 150/7 with big-M written by hand, where the optimum is 19; over `Int`, `lp` still misses 19 by 17/7 |
+| [`LpFacility.lean`](lp/LpFacility.lean) | the pinned `lp` leaves the mixed facility bound open on the same statement that `mip` proves in [Smoke.lean](../benchmarks/Smoke.lean) |
 
 ## Why the JSON backend and not the FFI one
 
